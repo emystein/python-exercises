@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "e6efe00b2698c954d7ad99c48ad5f9b4506656e8013d22edfedb7221d9f65da3"
+            "sha256": "dfc69c0d5cfbb88041faf9660d442f585d42199876cfe27a1e8ceb95eccd6cb2"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -23,10 +23,6 @@
             ],
             "index": "pypi",
             "version": "==1.2.2"
-        },
-        "python-exercises": {
-            "editable": true,
-            "path": "."
         }
     },
     "develop": {

@@ -10,7 +10,6 @@ v = {editable = true,version = "*"}
 
 [packages]
 ddt = "*"
-python-exercises = {editable = true,path = "."}
 
 [requires]
 python_version = "3.7"
