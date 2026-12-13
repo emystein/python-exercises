@@ -6,10 +6,6 @@ verify_ssl = true
 [dev-packages]
 ddt = "*"
 pytest = "*"
-v = {editable = true,version = "*"}
 
 [packages]
 ddt = "*"
-
-[requires]
-python_version = "3.7"
