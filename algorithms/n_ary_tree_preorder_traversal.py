@@ -1,0 +1,3 @@
+
+def preorder(root):
+    return []
