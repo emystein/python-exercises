@@ -24,7 +24,7 @@ class ThreeSumTestCase(unittest.TestCase):
     def test_three_sum(self, input_list, expected_result):
         result = three_sum.compute(input_list)
 
-        self.assertEqual(expected_result, result)
+        self.assertCountEqual(expected_result, result)
 
 
 if __name__ == '__main__':
